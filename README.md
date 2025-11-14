@@ -1,1 +1,18 @@
-# Portafolio-Proamming-Python
+# Proyectos en Mycompiler.io
+
+-[Hello worl](https://www.mycompiler.io/view/KHsHRM0AXBy)
+-[operaciones aritmetica](https://www.mycompiler.io/view/HJKzAs2vEPY)
+-[operaciones comparativas](https://www.mycompiler.io/view/7dnIPnJy0kU)
+-[Operaciones Logicas](https://www.mycompiler.io/view/GaG3K919WjS)
+-[Condicionales](https://www.mycompiler.io/view/CFDxSFpZ4IL)
+-[Loops](https://www.mycompiler.io/view/5rI1nAH0B85)
+-[Estructura de Datos](https://www.mycompiler.io/view/8s415VWhyMK)
+-[Lista de comprension](https://www.mycompiler.io/view/JRwmtdSAjgu)
+-[Tuplas](https://www.mycompiler.io/view/6tYUlsJW43p)
+-[Diccionario](https://www.mycompiler.io/view/6avHNTnHZrS)
+-[Set](https://www.mycompiler.io/view/2ZzL9SF9Luh)
+-[Funciones](https://www.mycompiler.io/view/DunsRcyFWxV)
+-[Excepciones](https://www.mycompiler.io/view/LQz6e5g6Kvc)
+-[Excepciones Personalizadas](https://www.mycompiler.io/view/5bIaSWzFziL)
+-[Entrada y Salida de Datos](https://www.mycompiler.io/view/K5UooOtgLzY)
+-[Modulos](https://www.mycompiler.io/view/5QbPUDxZO59)
